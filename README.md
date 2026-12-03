@@ -42,7 +42,12 @@ Multiplatform application developer, now specialising in **Artificial Intelligen
 - 💻 **Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)** · Cesur<br>
   *Higher Technician in Multiplatform Application Development*
 
-**🌐 Idiomas · Languages:** Español · Inglés C1 *(Cambridge C1 Advanced y B2 First · English C1, Cambridge certified)*
+### 🌐 Idiomas · Languages
+
+| Idioma · Language | Nivel · Level |
+|---|---|
+| 🇪🇸 Español · Spanish | Nativo · Native |
+| 🇬🇧 Inglés · English | **C1**: Cambridge C1 Advanced *(y B2 First · also B2 First)* |
 
 ---
 
