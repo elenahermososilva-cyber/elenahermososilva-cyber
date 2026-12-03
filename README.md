@@ -37,10 +37,10 @@ Multiplatform application developer, now specialising in **Artificial Intelligen
 
 ### 🎓 Formación · Education
 
-| | |
-|---|---|
-| 🧠 **Máster de FP en Inteligencia Artificial y Big Data** *(en curso · in progress)*<br>*Vocational master's in AI & Big Data* | CPIFP Alan Turing · Málaga TechPark |
-| 💻 **Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)**<br>*Higher Technician in Multiplatform Application Development* | Cesur |
+- 🧠 **Máster de FP en Inteligencia Artificial y Big Data** · CPIFP Alan Turing, Málaga TechPark *(en curso · in progress)*<br>
+  *Vocational master's in AI & Big Data*
+- 💻 **Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)** · Cesur<br>
+  *Higher Technician in Multiplatform Application Development*
 
 **🌐 Idiomas · Languages:** Español · Inglés C1 *(Cambridge C1 Advanced y B2 First · English C1, Cambridge certified)*
 
