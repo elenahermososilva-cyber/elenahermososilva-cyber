@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/elena-hermoso-silva-252bab366/"><img src="https://img.shields.io/badge/LinkedIn-Elena%20Hermoso%20Silva-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/elenahermososilva/"><img src="https://img.shields.io/badge/LinkedIn-Elena%20Hermoso%20Silva-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:elenahermososilva@gmail.com"><img src="https://img.shields.io/badge/Email-elenahermososilva%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
@@ -100,4 +100,4 @@ Multiplatform application developer, now specialising in **Artificial Intelligen
 
 ---
 
-<p align="center"><i>📫 ¿Hablamos? · Let's connect → <a href="https://www.linkedin.com/in/elena-hermoso-silva-252bab366/">LinkedIn</a> · <a href="mailto:elenahermososilva@gmail.com">Email</a></i></p>
+<p align="center"><i>📫 ¿Hablamos? · Let's connect → <a href="https://www.linkedin.com/in/elenahermososilva/">LinkedIn</a> · <a href="mailto:elenahermososilva@gmail.com">Email</a></i></p>
